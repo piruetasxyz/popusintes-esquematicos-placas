@@ -21,9 +21,6 @@ descripciones:
 # <!-- BOM_TABLE_START --> y <!-- BOM_TABLE_END --> de ese archivo.
 # "esquematico: false" o "placa: false" desactivan esa captura.
 modulos:
-  - nombre: ataconso
-    proyecto: ataconso/ataconso-v-0-rev-c/ataconso-v-0-rev-c
-    doc: docs/ataconso.md
   - nombre: chufe
     proyecto: chufe/chufe-v-0-rev-a/chufe-v-0-rev-a
     doc: docs/chufe.md
@@ -39,6 +36,3 @@ modulos:
   - nombre: relo
     proyecto: relo/relo-v-0-rev-a/relo-v-0-rev-a
     doc: docs/relo.md
-  - nombre: suma
-    proyecto: suma/suma-v-0-rev-a/suma-v-0-rev-a
-    doc: docs/suma.md

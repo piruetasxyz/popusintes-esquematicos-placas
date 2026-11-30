@@ -1540,7 +1540,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SOD-123FL_L2.8-W1.8-LS3.7-R-RD"
+		(property "Footprint" "popusintes:Diodo_SOD-123FL"
 			(at 76.2 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -1932,7 +1932,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SOD-123FL_L2.8-W1.8-LS3.7-R-RD"
+		(property "Footprint" "popusintes:Diodo_SOD-123FL"
 			(at 76.2 64.77 0)
 			(hide yes)
 			(show_name no)
