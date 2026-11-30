@@ -2,7 +2,7 @@
 
 Documentación por módulo, incluyendo la lista de materiales bill of materials (BOM) de cada uno.
 
-- [ataconso](./ataconso.md)
+- [ataconso](https://github.com/piruetasxyz/ataconso): ahora en su propio repositorio.
 - [chufe](./chufe.md)
 - [chufebu](./chufebu.md)
 - [diente](./diente.md)
